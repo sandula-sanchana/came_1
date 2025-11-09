@@ -58,6 +58,63 @@ go to [top](#heading) // scroll to top
 
 this is the pic ![mahinda](pic.jpg)  
 
+### code  inline
+
+Execute `javac hello.java`
+
+### code block
+
+``` java
+ void main(){
+     IO.println("HEYY")
+}  
+'''
+
+``` javascript  
+      function t(){
+         console.log(x);
+    }
+ ```
+
+ ### list
+
+ #### orderd list
+
+ 1. rrr  
+ 2. tttt  
+ 3. rrrr  
+    1. 1111  
+    2. 4444  
+ 4. eeee   
+
+ #### unordered
+
+ * efef  
+ * efef
+    * efef
+
+
+ #### task list - check box // not owking on vs code 
+
+* [x] task 1
+* [ ] task 2
+* [x] task 3
+
+- [x] task 4
+
+
+### table  
+
+|efef|feff|dwdwd |  
+|:----:|----|-----:| // aligning :: center, -: right  
+|c001|dwdw|wdwdw |
+
+
+
+
+
+
+
 
 
 
