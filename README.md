@@ -109,6 +109,25 @@ Execute `javac hello.java`
 |:----:|----|-----:| // aligning :: center, -: right  
 |c001|dwdw|wdwdw |
 
+### emogies
+
+this is :smile:  
+this is :wink: 
+
+
+### quote
+
+> this is a quote  
+
+### html  // full or parcial
+
+
+<h1 style="color:blue;">heeee</h1>
+
+img tag works too
+
+
+
 
 
 
